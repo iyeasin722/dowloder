@@ -1,0 +1,6 @@
+{
+  "name": "DownloadHub",
+  "description": "A high-performance, mobile-first download portal with categorized apps, games, software, privacy policy, contact form, dark/light theme, and Adsterra ad zone integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
